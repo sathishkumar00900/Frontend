@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payroll Management System</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+        color: white;
+        min-height: 100vh;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 60px;
+    }
+
+    header h2 {
+        color: #38bdf8;
+    }
+
+    nav a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+    }
+
+    nav a:hover {
+        color: #38bdf8;
+    }
+
+    .hero {
+        text-align: center;
+        margin-top: 100px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        color: #cbd5f5;
+        margin-bottom: 40px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .buttons input {
+        padding: 12px 15px;
+        width: 250px;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+    }
+
+    .buttons button {
+        padding: 12px 25px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .btn-primary {
+        background: #22c55e;
+        color: white;
+    }
+
+    .btn-secondary {
+        background: transparent;
+        color: white;
+        border: 1px solid white;
+    }
+
+    .btn-primary:hover {
+        background: #16a34a;
+    }
+
+    .btn-secondary:hover {
+        background: white;
+        color: #0f172a;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 120px;
+        color: #94a3b8;
+        font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+        .hero h1 {
+            font-size: 32px;
+        }
+
+        .buttons {
+            flex-direction: column;
+        }
+
+        .buttons input {
+            width: 100%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h2>PayRollPro</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Login</a>
+        <a href="#">Register</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>The Future of Payroll Management</h1>
+    <p>
+        Simplify employee salary processing, tax calculation, and reports with our
+        secure and easy-to-use Payroll Management System.
+    </p>
+
+    <div class="buttons">
+        <input type="email" placeholder="Enter your email">
+        <button class="btn-primary">Get Started</button>
+        <button class="btn-secondary">View Demo</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Payroll Management System | All Rights Reserved
+</footer>
+
+</body>
+</html>
+
